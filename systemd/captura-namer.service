@@ -6,7 +6,8 @@ After=graphical-session.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 %h/.local/share/captura-namer/captura-namer.py
+ExecStart=/usr/bin/python3 %h/.local/share/captura-namer/captura-namer.py watch
+ExecReload=/bin/kill -HUP $MAINPID
 Environment=PYTHONUNBUFFERED=1
 Environment=PATH=%h/.opencode/bin:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
 Restart=always

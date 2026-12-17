@@ -24,8 +24,13 @@ name_template = "{date} - {desc}"
 
 # Filtro de falsos positivos: só processa nomes que casam com a expressão.
 # Padrão do GNOME em pt_BR ("Captura de tela de 2026-12-17 12-14-14.png").
+# Em outro idioma, ajuste a expressão (ex.: "Screenshot from ..." em inglês).
 only_screenshot_names = true
 screenshot_pattern = '^Captura de tela de \d{4}-\d{2}-\d{2} \d{2}-\d{2}-\d{2}.*\.(?:png|jpe?g|webp)$'
 
 notify = true
 notify_on_failure = true
+
+# Janela de renomear: "auto" (GTK4/libadwaita, cai para zenity se faltar),
+# "gtk", "zenity".
+dialog_backend = "auto"
